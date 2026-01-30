@@ -5,6 +5,7 @@ from auth.auth_middleware import get_current_user
 
 router = APIRouter()
 
+
 # Include signup + login
 router.include_router(signup_router)
 router.include_router(login_router)
